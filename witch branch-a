@@ -1,0 +1,20 @@
+[33mcommit 714d0c981290df144672ca335015a09311584e22[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m
+Merge: 935141f 30ea046
+Author: keitohiraishi-sys <keitohiraishi@keio.jp>
+Date:   Wed Jul 29 12:41:10 2026 +0900
+
+    Merge pull request #2 from keitohiraishi-sys/branch-b
+    
+    update the favorite food on branch-b
+
+[33mcommit 30ea0461097cce4d473055670ae55315e2e40fa2[m[33m ([m[1;31morigin/branch-b[m[33m, [m[1;32mbranch-b[m[33m)[m
+Author: keitohiraishi <keitohiraishi@keio.jp>
+Date:   Wed Jul 29 03:40:32 2026 +0000
+
+    update the favorite food on branch-b
+
+[33mcommit 935141f16fd04e400ff2ebef8f530a4e4d10bf06[m
+Author: keitohiraishi <keitohiraishi@keio.jp>
+Date:   Wed Jul 29 03:38:07 2026 +0000
+
+    initial commit
